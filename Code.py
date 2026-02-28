@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # 1. LOAD DATA
-df = pd.read_csv("E:\\Notes\\INtro to Ai\\Code\\winemag-data-130k-v2.csv")
+df = pd.read_csv('winemag-data-130k-v2.csv')
 
 # 2. PREPROCESSING
 # Removing rows without price (as discussed in Methodology)
